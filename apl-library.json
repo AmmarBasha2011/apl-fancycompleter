@@ -1,0 +1,20 @@
+{
+  "name": "fancycompleter",
+  "package": "fancycompleter",
+  "version": "1.0.0",
+  "title": "مكتبة fancycompleter — مكتبة fancycompleter للغة APL للغة APL",
+  "description": "مكتبة fancycompleter للغة APL. كلمات عربية للغة APL تلف حزمة fancycompleter.",
+  "entry": "fancycompleter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fancycompleter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fancycompleter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fancycompleter"
+}
