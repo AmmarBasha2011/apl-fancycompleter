@@ -3,7 +3,7 @@
  "package": "fancycompleter",
  "version": "1.0.0",
  "title": "مكتبة fancycompleter للغة APL",
- "description": "مكتبة fancycompleter للغة APL. كلمات عربية للغة APL تلف حزمة fancycompleter.",
+ "description": "إكمال تلقائي ملوّن لسطر أوامر بايثون بأسماء عربية: دعم pyrepl وpyreadline.",
  "entry": "fancycompleter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
